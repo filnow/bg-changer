@@ -1,3 +1,5 @@
+
+
 # About
 
 This project is mostly for learning dash/flask and mediapipe/opencv/paddleseg.
@@ -19,6 +21,7 @@ The results are as good as most online background removers or changers.
 git clone https://github.com/filnow/bg-changer.git
 cd bg-changer
 pip install -r requirements.txt
+wget https://paddleseg.bj.bcebos.com/matting/models/ppmattingv2-stdc1-human_512.pdparams -O config/ppmattingv2-stdc1-human_512.pdparams
 python3 app.py
 
 ```
